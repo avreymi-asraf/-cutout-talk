@@ -1,0 +1,38 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Python caches & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Agent audit scratch outputs
+.audit/
+
+# Heavy raw media, intermediate renders, and final video exports
+# (Directory structure is preserved via tracked .gitkeep files)
+assets/audio/raw/*
+!assets/audio/raw/.gitkeep
+assets/audio/clips/*
+!assets/audio/clips/.gitkeep
+assets/frames/*
+!assets/frames/.gitkeep
+assets/video_beats/*
+!assets/video_beats/.gitkeep
+assets/exports/*
+!assets/exports/.gitkeep
+
+# Temporary subtitle / concat scratch files
+*.tmp
+*.concat.txt
+*.ass

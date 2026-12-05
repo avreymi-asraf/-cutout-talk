@@ -1,0 +1,120 @@
+{
+  "clip_id": "example_tiny_bed",
+  "title": "The Tiny Kindergarten Bed & Wooden Door",
+  "language": "he-en",
+  "source_audio": "assets/audio/raw/conversation_master.wav",
+  "source_srt": "assets/audio/raw/conversation_master.srt",
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 8,
+    "paper": "assets/base/paper/sketchbook_offwhite_1080x1920.png"
+  },
+  "start": "00:02:14.000",
+  "end": "00:02:32.000",
+  "speakers": [
+    {
+      "speaker_id": "narrator",
+      "display_name": "Narrator",
+      "default_face": "assets/base/faces/narrator_neutral.png",
+      "expressions": {
+        "neutral": "assets/base/faces/narrator_neutral.png",
+        "shocked": "assets/base/faces/narrator_shocked.png",
+        "smirking": "assets/base/faces/narrator_smirking.png"
+      }
+    },
+    {
+      "speaker_id": "friend",
+      "display_name": "Friend",
+      "default_face": "assets/base/faces/friend_neutral.png",
+      "expressions": {
+        "neutral": "assets/base/faces/friend_neutral.png",
+        "smirking": "assets/base/faces/friend_smirking.png"
+      }
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "beat_01",
+      "start": "00:00:00.000",
+      "end": "00:00:09.500",
+      "active_speaker": "narrator",
+      "animation_mode": "local-cutout",
+      "keyframe_mode": "headless-body",
+      "scene_description": "Wide deadpan view on blank off-white sketchbook paper: narrator lies flat on his back in an absurdly tiny kindergarten bed drawn in thin black ink, stick legs poking over the footboard while friend stands deadpan beside the bed listening.",
+      "dialogue_summary": "Narrator explains arriving at the room and realizing the bed is literally a tiny kindergarten cot.",
+      "characters": [
+        {
+          "speaker_id": "narrator",
+          "expression": "shocked",
+          "pose": "lying stiffly on his back in a comically tiny kindergarten bed, flat olive-green doodled t-shirt, thin black stick arms straight at his sides, stick legs dangling past the short bed frame",
+          "body_asset": "assets/base/bodies/lying_tiny_bed.png",
+          "head_anchor": {
+            "x": 360,
+            "y": 640,
+            "scale": 0.23,
+            "pivot_y": 0.82
+          }
+        },
+        {
+          "speaker_id": "friend",
+          "expression": "neutral",
+          "pose": "standing upright to the right of the bed with stick arms hanging loosely, wearing a flat olive-green doodled t-shirt",
+          "body_asset": "assets/base/bodies/standing_deadpan.png",
+          "head_anchor": {
+            "x": 770,
+            "y": 560,
+            "scale": 0.23,
+            "pivot_y": 0.85
+          }
+        }
+      ],
+      "props": [
+        "comically tiny kindergarten bed frame with thin vertical bars drawn in thin uneven black fine-liner ink",
+        "small flat rectangular pillow sketched in thin black ink"
+      ],
+      "camera_notes": "Static locked-off flat sketchbook view, zero zoom or pan."
+    },
+    {
+      "beat_id": "beat_02",
+      "start": "00:00:09.500",
+      "end": "00:00:18.000",
+      "active_speaker": "friend",
+      "animation_mode": "i2v",
+      "keyframe_mode": "full-scene",
+      "scene_description": "Narrator remains wide-eyed lying stiffly on the tiny kindergarten bed on the left while friend leans down at the foot of the bed on the right, sliding a whole paneled wooden door straight underneath the mattress as a makeshift bed extension.",
+      "dialogue_summary": "Punchline: instead of getting a real bed, the friend calmly slides a detached wooden door under the mattress.",
+      "characters": [
+        {
+          "speaker_id": "narrator",
+          "expression": "shocked",
+          "pose": "lying flat on his back on the tiny bed with wide-eyed disbelief, flat olive-green doodled t-shirt, thin black stick arm dangling off the side",
+          "body_asset": "assets/base/bodies/lying_tiny_bed.png",
+          "head_anchor": {
+            "x": 340,
+            "y": 520,
+            "scale": 0.22,
+            "pivot_y": 0.82
+          }
+        },
+        {
+          "speaker_id": "friend",
+          "expression": "smirking",
+          "pose": "bent slightly forward at the foot of the bed holding the edge of a paneled door with both thin black stick hands, flat olive-green doodled t-shirt",
+          "body_asset": "assets/base/bodies/sliding_door_under_bed.png",
+          "head_anchor": {
+            "x": 740,
+            "y": 500,
+            "scale": 0.22,
+            "pivot_y": 0.85
+          }
+        }
+      ],
+      "props": [
+        "comically tiny kindergarten bed frame drawn in thin uneven black fine-liner ink",
+        "detached four-panel wooden door drawn strictly in thin uneven black fine-liner ink with a simple black-ink doorknob, sliding horizontally under the mattress"
+      ],
+      "camera_notes": "Static locked-off flat sketchbook view, zero zoom or pan."
+    }
+  ]
+}
